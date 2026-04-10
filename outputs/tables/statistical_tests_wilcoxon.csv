@@ -1,0 +1,5 @@
+comparison,p_value,significant_0_05
+Model_A_baseline vs Model_0_naive_lag1,0.01111915427747059,Yes
+Model_A_baseline vs Model_B_baseline_trend,0.001321508613547791,Yes
+Model_A_baseline vs Model_C_baseline_sentiment,0.0006441124064086981,Yes
+Model_A_baseline vs Model_D_full,0.00010871957758954462,Yes

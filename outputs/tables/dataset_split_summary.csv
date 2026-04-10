@@ -1,0 +1,4 @@
+split,weeks,observations
+test,40,120
+train,189,567
+val,40,120

@@ -1,0 +1,7 @@
+model,split,statistic,pvalue,note
+Model_B_baseline_trend,val,4304.0,0.038771987107494583,alternative=greater means model has lower errors than baseline
+Model_B_baseline_trend,test,4778.0,0.001321508613547791,alternative=greater means model has lower errors than baseline
+Model_C_baseline_sentiment,val,3198.0,0.8710464015787098,alternative=greater means model has lower errors than baseline
+Model_C_baseline_sentiment,test,4859.0,0.0006441124064086981,alternative=greater means model has lower errors than baseline
+Model_D_full,val,3531.0,0.6022857818962413,alternative=greater means model has lower errors than baseline
+Model_D_full,test,5042.0,0.00010871957758954462,alternative=greater means model has lower errors than baseline

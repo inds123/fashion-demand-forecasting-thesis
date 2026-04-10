@@ -1,0 +1,35 @@
+{
+  "m5_cat_to_fashion": {
+    "FOODS": "TOPS_BASIC",
+    "HOBBIES": "ACCESSORIES_JEWELRY_OTHER",
+    "HOUSEHOLD": "BOTTOMS"
+  },
+  "amazon_keyword_to_fashion": {
+    "tshirt": "TOPS_BASIC",
+    "t-shirt": "TOPS_BASIC",
+    "top": "TOPS_BASIC",
+    "shirt": "TOPS_BASIC",
+    "hoodie": "TOPS_SWEATSHIRTS_HOODIES",
+    "sweatshirt": "TOPS_SWEATSHIRTS_HOODIES",
+    "jean": "BOTTOMS",
+    "pant": "BOTTOMS",
+    "trouser": "BOTTOMS",
+    "legging": "BOTTOMS",
+    "dress": "DRESSES_JUMPSUITS",
+    "jumpsuit": "DRESSES_JUMPSUITS",
+    "bra": "UNDERWEAR_NIGHTWEAR",
+    "underwear": "UNDERWEAR_NIGHTWEAR",
+    "nightwear": "UNDERWEAR_NIGHTWEAR",
+    "shoe": "FOOTWEAR",
+    "sneaker": "FOOTWEAR",
+    "boot": "FOOTWEAR",
+    "bag": "BAGS_LUGGAGE_WALLETS",
+    "wallet": "BAGS_LUGGAGE_WALLETS",
+    "luggage": "BAGS_LUGGAGE_WALLETS",
+    "scarf": "ACCESSORIES_JEWELRY_OTHER",
+    "belt": "ACCESSORIES_JEWELRY_OTHER",
+    "ring": "ACCESSORIES_JEWELRY_OTHER",
+    "necklace": "ACCESSORIES_JEWELRY_OTHER",
+    "bracelet": "ACCESSORIES_JEWELRY_OTHER"
+  }
+}
